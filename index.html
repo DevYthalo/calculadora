@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculadoras Online</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Calculadoras Online</h1>
+        <p>Ferramentas simples para facilitar seus cálculos</p>
+    </header>
+
+    <main class="container">
+
+        <!-- CALCULADORA DE IMC -->
+        <section class="calculadora">
+
+            <h2>Calculadora de IMC</h2>
+
+            <p>
+                Descubra seu Índice de Massa Corporal.
+            </p>
+
+            <form id="formIMC">
+
+                <label for="pesoIMC">Peso (kg)</label>
+                <input
+                    type="number"
+                    id="pesoIMC"
+                    placeholder="Ex: 72"
+                    min="1"
+                    step="any"
+                    required
+                >
+
+                <label for="alturaIMC">Altura (cm)</label>
+                <input
+                    type="number"
+                    id="alturaIMC"
+                    placeholder="Ex: 172"
+                    min="1"
+                    step="any"
+                    required
+                >
+
+                <button type="submit">Calcular IMC</button>
+
+            </form>
+
+            <div id="resultadoIMC" class="resultado" aria-live="polite"></div>
+
+        </section>
+
+
+        <!-- CALCULADORA DE TMB -->
+        <section class="calculadora">
+
+            <h2>Taxa Metabólica Basal</h2>
+
+            <p>
+                Calcule a quantidade aproximada de calorias
+                que seu corpo utiliza em repouso.
+            </p>
+
+            <form id="formTMB">
+
+                <label for="sexo">Sexo</label>
+
+                <select id="sexo" required>
+                    <option value="">Selecione</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                </select>
+
+                <label for="idade">Idade</label>
+                <input
+                    type="number"
+                    id="idade"
+                    placeholder="Ex: 25"
+                    min="1"
+                    max="120"
+                    step="1"
+                    required
+                >
+
+                <label for="pesoTMB">Peso (kg)</label>
+                <input
+                    type="number"
+                    id="pesoTMB"
+                    placeholder="Ex: 72"
+                    min="1"
+                    step="any"
+                    required
+                >
+
+                <label for="alturaTMB">Altura (cm)</label>
+                <input
+                    type="number"
+                    id="alturaTMB"
+                    placeholder="Ex: 172"
+                    min="1"
+                    step="any"
+                    required
+                >
+
+                <button type="submit">Calcular TMB</button>
+
+            </form>
+
+            <div id="resultadoTMB" class="resultado" aria-live="polite"></div>
+
+        </section>
+
+
+        <!-- CALCULADORA DE SALÁRIO -->
+        <section class="calculadora">
+
+            <h2>Calculadora de Salário Líquido</h2>
+
+            <p>
+                Estime seu salário após os descontos de INSS e IRRF.
+            </p>
+
+            <form id="formSalario">
+
+                <label for="salarioBruto">Salário bruto (R$)</label>
+                <input
+                    type="number"
+                    id="salarioBruto"
+                    placeholder="Ex: 3000"
+                    min="0.01"
+                    step="any"
+                    required
+                >
+
+                <label for="dependentes">Dependentes para IRRF</label>
+                <input
+                    type="number"
+                    id="dependentes"
+                    value="0"
+                    min="0"
+                    max="100"
+                    step="1"
+                    required
+                >
+
+                <button type="submit">Calcular Salário</button>
+
+            </form>
+
+            <div id="resultadoSalario" class="resultado" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Calculadoras Online - Projeto de estudos</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
